@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cómo distribuir cuadros en una pared | Trazo y Hueco</title><meta name="description" content="Calcula la separación entre marcos de igual ancho y dónde marcar el centro de cada uno.">
+<link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+<body data-mode="0"><header><strong><i></i>Trazo y Hueco</strong><nav><a aria-current="page" href="index.html">Cuadros</a><a  href="baldas.html">Baldas</a><a  href="listones.html">Listones</a></nav></header>
+<main><small>GUÍA DE MEDIDAS　 /　 01</small><h1>Cómo distribuir cuadros en una pared</h1><p>Calcula la separación entre marcos de igual ancho y dónde marcar el centro de cada uno.</p>
+<section><form><h2>Medidas en cm</h2><label>Ancho de pared<input required type="number" min="0.01" max="10000" step="0.01" value="300"></label><label>Ancho del marco<input required type="number" min="0.01" max="10000" step="0.01" value="50"></label><label>Número de cuadros<input required type="number" min="1" max="100" step="1" value="3"></label>
+<label>Extremos<select><option>Márgenes iguales</option><option >Al ras</option></select></label><button type="reset">Restablecer ejemplo</button></form>
+<div class="plan"><small>VISTA A ESCALA · DISTRIBUCIÓN HORIZONTAL</small><div id="drawing"></div><output></output></div></section>
+<article><button onclick="window.print()">Imprimir / PDF</button><h2>Marcas desde la izquierda</h2><div id="marks"></div>
+<h2>Mide los marcos por fuera</h2><p>En una pared de 300 cm, tres marcos de 50 cm ocupan 150 cm. Quedan 150 cm para cuatro huecos iguales de 37,5 cm. El primer centro cae a 62,5 cm del borde izquierdo.</p><p>Si quieres centrar la serie sobre un sofá, usa el ancho del sofá y toma su extremo izquierdo como origen. Para dos enganches simétricos separados 24 cm, marca 12 cm a cada lado del centro. Comprueba el reverso de cada marco antes de trasladar las marcas.</p><h2>Cómo se calcula el hueco</h2><p>Resta del espacio disponible el tamaño de una pieza multiplicado por la cantidad. Divide el sobrante entre la cantidad más uno si dejas márgenes iguales o entre la cantidad menos uno si ajustas los extremos al ras. Los resultados se redondean a dos decimales en centímetros.</p></article>
+<footer>Trazo y Hueco · Las medidas se calculan en tu dispositivo. Esta versión no instala cookies ni incluye publicidad o analítica. El alojamiento puede registrar datos técnicos de acceso.</footer></main></body></html>

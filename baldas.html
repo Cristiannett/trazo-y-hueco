@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cómo repartir baldas en un mueble | Trazo y Hueco</title><meta name="description" content="Calcula la altura de cada estante y el espacio útil entre baldas del mismo grosor.">
+<link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+<body data-mode="1"><header><strong><i></i>Trazo y Hueco</strong><nav><a  href="index.html">Cuadros</a><a aria-current="page" href="baldas.html">Baldas</a><a  href="listones.html">Listones</a></nav></header>
+<main><small>GUÍA DE MEDIDAS　 /　 02</small><h1>Cómo repartir baldas en un mueble</h1><p>Calcula la altura de cada estante y el espacio útil entre baldas del mismo grosor.</p>
+<section><form><h2>Medidas en cm</h2><label>Altura interior<input required type="number" min="0.01" max="10000" step="0.01" value="180"></label><label>Grosor de balda<input required type="number" min="0.01" max="10000" step="0.01" value="2"></label><label>Número de baldas<input required type="number" min="1" max="100" step="1" value="4"></label>
+<label>Extremos<select><option>Márgenes iguales</option><option >Al ras</option></select></label><button type="reset">Restablecer ejemplo</button></form>
+<div class="plan"><small>VISTA A ESCALA · ALZADO</small><div id="drawing"></div><output></output></div></section>
+<article><button onclick="window.print()">Imprimir / PDF</button><h2>Marcas desde la base</h2><div id="marks"></div>
+<h2>Cuenta solo las baldas interiores</h2><p>Un hueco de 180 cm con cuatro baldas de 2 cm deja 172 cm libres. Al dividirlos en cinco espacios quedan 34,4 cm por nivel. La primera balda va de 34,4 a 36,4 cm desde la base.</p><p>Mide entre la cara superior de la base y la inferior de la tapa. Si tu archivador mide 35 cm, no cabe en este ejemplo. Prueba con tres baldas para obtener 43,5 cm libres. Las marcas indican caras del tablero. Ajusta por separado la posición de los soportes.</p><h2>Cómo se calcula el hueco</h2><p>Resta del espacio disponible el tamaño de una pieza multiplicado por la cantidad. Divide el sobrante entre la cantidad más uno si dejas márgenes iguales o entre la cantidad menos uno si ajustas los extremos al ras. Los resultados se redondean a dos decimales en centímetros.</p></article>
+<footer>Trazo y Hueco · Las medidas se calculan en tu dispositivo. Esta versión no instala cookies ni incluye publicidad o analítica. El alojamiento puede registrar datos técnicos de acceso.</footer></main></body></html>
