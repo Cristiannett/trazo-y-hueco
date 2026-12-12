@@ -4,6 +4,15 @@ function render(){
  const [length,size,n]=Array.from(form.querySelectorAll('input'),e=>Math.round(e.valueAsNumber*100))
  const count=n/100, flush=form.querySelector('select').selectedIndex
  const free=length-size*count
+ const min=document.querySelector('#minimum')
+ const limit=Math.round(min.valueAsNumber*100)
+ const max=Math.max(0,Math.floor((length+(flush?limit:-limit))/(size+limit)))
+ const apply=document.querySelector('#applyCount')
+ const valid=min.checkValidity()&&form.elements[0].checkValidity()&&form.elements[1].checkValidity()
+ const fits=max>=(flush?2:1)
+ document.querySelector('#capacity').textContent=!valid?'Revisa las medidas.':!fits?'No hay espacio suficiente con estos extremos.':'Máximo de piezas: '+max+'.'+(max>100?' El plano admite hasta 100.':'')
+ apply.disabled=!valid||!fits||max>100
+ apply.onclick=()=>{form.elements[2].value=max;render();form.scrollIntoView()}
  drawing.innerHTML=marks.innerHTML=''
  const out=document.querySelector('output')
  if(!form.checkValidity()||free<0||flush&&count===1){
@@ -23,6 +32,7 @@ function render(){
  marks.innerHTML='<table><thead><tr><th>N.º</th><th>Inicio</th><th>Centro</th><th>Fin</th></tr></thead><tbody>'+rows+'</tbody></table><p>En centímetros, de '+(vertical?'abajo arriba':'izquierda a derecha')+'.</p>'
 }
 form.oninput=render
+document.querySelector('#minimum').oninput=render
 form.onreset=()=>setTimeout(render)
 form.onsubmit=e=>e.preventDefault()
 render()

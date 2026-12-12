@@ -8,5 +8,9 @@
 <label>Extremos<select><option>Márgenes iguales</option><option >Al ras</option></select></label><button type="reset">Restablecer ejemplo</button></form>
 <div class="plan"><small>VISTA A ESCALA · ALZADO</small><div id="drawing"></div><output></output></div></section>
 <article><button onclick="window.print()">Imprimir / PDF</button><h2>Marcas desde la base</h2><div id="marks"></div>
+<aside><h2>¿Cuántas baldas caben?</h2>
+<p>Elige el espacio libre mínimo que quieres conservar. Se aplican las medidas y los extremos del plano superior. Con márgenes iguales se reserva ese mínimo también en los dos extremos.</p>
+<label>Hueco mínimo en cm<input id="minimum" type="number" min="0" max="10000" step="0.01" value="35" required></label>
+<p id="capacity" aria-live="polite"></p><button id="applyCount">Usar esta cantidad en el plano</button></aside>
 <h2>Cuenta solo las baldas interiores</h2><p>Un hueco de 180 cm con cuatro baldas de 2 cm deja 172 cm libres. Al dividirlos en cinco espacios quedan 34,4 cm por nivel. La primera balda va de 34,4 a 36,4 cm desde la base.</p><p>Mide entre la cara superior de la base y la inferior de la tapa. Si tu archivador mide 35 cm, no cabe en este ejemplo. Prueba con tres baldas para obtener 43,5 cm libres. Las marcas indican caras del tablero. Ajusta por separado la posición de los soportes.</p><h2>Cómo se calcula el hueco</h2><p>Resta del espacio disponible el tamaño de una pieza multiplicado por la cantidad. Divide el sobrante entre la cantidad más uno si dejas márgenes iguales o entre la cantidad menos uno si ajustas los extremos al ras. Los resultados se redondean a dos decimales en centímetros.</p></article>
 <footer>Trazo y Hueco · Las medidas se calculan en tu dispositivo. Esta versión no instala cookies ni incluye publicidad o analítica. El alojamiento puede registrar datos técnicos de acceso.</footer></main></body></html>
